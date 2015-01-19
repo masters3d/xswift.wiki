@@ -5,7 +5,7 @@ TODO:
 - [X] meetup
 - [X] twelve-days
 - [X] space-age
-- [ ] gigasecond
+- [X] gigasecond
 - [ ] triangle
 - [ ] scrabble-score
 - [ ] roman-numerals
