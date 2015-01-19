@@ -4,7 +4,7 @@ TODO:
 - [X] sum-of-multiples
 - [X] meetup
 - [X] twelve-days
-- [ ] space-age
+- [X] space-age
 - [ ] gigasecond
 - [ ] triangle
 - [ ] scrabble-score
