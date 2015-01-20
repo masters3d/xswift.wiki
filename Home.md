@@ -6,7 +6,7 @@ TODO:
 - [X] twelve-days
 - [X] space-age
 - [X] gigasecond
-- [ ] triangle
+- [X] triangle
 - [ ] scrabble-score
 - [ ] roman-numerals
 - [ ] binary
