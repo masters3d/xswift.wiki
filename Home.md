@@ -7,7 +7,7 @@ TODO:
 - [X] space-age
 - [X] gigasecond
 - [X] triangle
-- [ ] scrabble-score
+- [X] scrabble-score
 - [ ] roman-numerals
 - [ ] binary
 - [ ] prime-factors
