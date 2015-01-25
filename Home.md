@@ -9,7 +9,7 @@ TODO:
 - [X] triangle
 - [X] scrabble-score
 - [X] roman-numerals
-- [ ] binary
+- [X] binary
 - [ ] prime-factors
 - [ ] raindrops
 - [ ] strain
