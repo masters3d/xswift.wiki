@@ -8,7 +8,7 @@ TODO:
 - [X] gigasecond
 - [X] triangle
 - [X] scrabble-score
-- [ ] roman-numerals
+- [X] roman-numerals
 - [ ] binary
 - [ ] prime-factors
 - [ ] raindrops
