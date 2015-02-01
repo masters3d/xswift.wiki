@@ -10,8 +10,8 @@ TODO:
 - [X] scrabble-score
 - [X] roman-numerals
 - [X] binary
-- [ ] prime-factors
-- [ ] raindrops
+- [X] prime-factors
+- [X] raindrops
 - [ ] strain
 - [ ] atbash-cipher
 - [ ] crypto-square
