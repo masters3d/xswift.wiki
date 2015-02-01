@@ -12,7 +12,7 @@ TODO:
 - [X] binary
 - [X] prime-factors
 - [X] raindrops
-- [ ] strain
+- [X] strain
 - [ ] atbash-cipher
 - [ ] crypto-square
 - [ ] trinary
