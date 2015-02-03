@@ -13,7 +13,7 @@ TODO:
 - [X] prime-factors
 - [X] raindrops
 - [X] strain
-- [ ] atbash-cipher
+- [X] atbash-cipher
 - [ ] crypto-square
 - [ ] trinary
 - [ ] rna-transcription
