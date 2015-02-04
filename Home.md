@@ -14,7 +14,7 @@ TODO:
 - [X] raindrops
 - [X] strain
 - [X] atbash-cipher
-- [ ] crypto-square
+- [X] crypto-square
 - [ ] trinary
 - [ ] rna-transcription
 - [ ] sieve
