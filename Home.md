@@ -15,9 +15,9 @@ TODO:
 - [X] strain
 - [X] atbash-cipher
 - [X] crypto-square
-- [ ] trinary
-- [ ] rna-transcription
-- [ ] sieve
+- [X] trinary
+- [x] rna-transcription
+- [X] sieve
 - [ ] simple-cipher
 - [ ] octal
 - [ ] luhn
