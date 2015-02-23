@@ -19,7 +19,7 @@ TODO:
 - [x] rna-transcription
 - [X] sieve
 - [ ] simple-cipher
-- [ ] octal
+- [X] octal
 - [ ] luhn
 - [ ] pig-latin
 - [ ] pythagorean-triplet
