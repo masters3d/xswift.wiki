@@ -20,7 +20,7 @@ TODO:
 - [X] sieve
 - [ ] simple-cipher
 - [X] octal
-- [ ] luhn
+- [x] luhn
 - [ ] pig-latin
 - [ ] pythagorean-triplet
 - [ ] series
