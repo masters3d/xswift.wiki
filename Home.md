@@ -21,9 +21,9 @@ TODO:
 - [ ] simple-cipher
 - [X] octal
 - [x] luhn
-- [ ] pig-latin
-- [ ] pythagorean-triplet
-- [ ] series
+- [X] pig-latin
+- [X] pythagorean-triplet
+- [X] series
 - [ ] difference-of-squares
 - [ ] secret-handshake
 - [ ] clock
