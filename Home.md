@@ -24,7 +24,7 @@ TODO:
 - [X] pig-latin
 - [X] pythagorean-triplet
 - [X] series
-- [ ] difference-of-squares
+- [x] difference-of-squares
 - [ ] secret-handshake
 - [ ] clock
 - [ ] linked-list
