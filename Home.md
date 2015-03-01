@@ -25,8 +25,8 @@ TODO:
 - [X] pythagorean-triplet
 - [X] series
 - [x] difference-of-squares
-- [ ] secret-handshake
-- [ ] clock
+- [X] secret-handshake
+- [X] clock
 - [ ] linked-list
 - [ ] wordy
 - [ ] tournament
