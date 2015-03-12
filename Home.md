@@ -18,7 +18,7 @@ TODO:
 - [X] trinary
 - [x] rna-transcription
 - [X] sieve
-- [ ] simple-cipher
+- [ ] simple-cipher   // Needs Implementation
 - [X] octal
 - [x] luhn
 - [X] pig-latin
@@ -27,8 +27,8 @@ TODO:
 - [x] difference-of-squares
 - [X] secret-handshake
 - [X] clock
-- [ ] linked-list
-- [ ] wordy
-- [ ] tournament
+- [X] linked-list
+- [ ] wordy          // Needs Implementation
+- [ ] tournament  // next batch
 
 
