@@ -27,6 +27,7 @@ TODO:
 - [x] difference-of-squares
 - [X] secret-handshake
 - [X] clock
+- [X] simply linked-list
 - [X] linked-list
 - [ ] wordy          // Needs Implementation
 - [ ] tournament  // next batch
