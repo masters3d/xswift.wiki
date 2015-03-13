@@ -18,7 +18,6 @@ TODO:
 - [X] trinary
 - [x] rna-transcription
 - [X] sieve
-- [ ] simple-cipher   // Needs Implementation
 - [X] octal
 - [x] luhn
 - [X] pig-latin
@@ -30,6 +29,7 @@ TODO:
 - [X] simply linked-list
 - [X] linked-list
 - [ ] wordy          // Needs Implementation
-- [ ] tournament  // next batch
+- [ ] simple-cipher   // Needs Implementation
+- [ ] tournament  // Postponed
 
 
