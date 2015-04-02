@@ -1,34 +1,22 @@
 Welcome to the xswift wiki!
 
 TODO:
-- [X] sum-of-multiples
-- [X] meetup
-- [X] twelve-days
-- [X] space-age
-- [X] gigasecond
-- [X] triangle
-- [X] scrabble-score
-- [X] roman-numerals
-- [X] binary
-- [X] prime-factors
-- [X] raindrops
-- [X] strain
-- [X] atbash-cipher
-- [X] crypto-square
-- [X] trinary
-- [x] rna-transcription
-- [X] sieve
-- [X] octal
-- [x] luhn
-- [X] pig-latin
-- [X] pythagorean-triplet
-- [X] series
-- [x] difference-of-squares
-- [X] secret-handshake
-- [X] clock
-- [X] simply linked-list
-- [X] linked-list
-- [X] wordy          
-- [X] simple-cipher   
-- [X] tournament  
+
 - [ ] acronym //https://github.com/exercism/xcsharp/commit/9c5e3a8c00513338b4842c0e0cf9006b40e01a15
+- [ ] grains
+- [ ] kindergarten-garden
+- [ ] robot-simulator
+- [ ] queen-attack
+- [ ] binary-search-tree
+- [ ] hexadecimal
+- [ ] largest-series-product
+- [ ] matrix
+- [ ] house
+- [ ] minesweeper
+- [ ] ocr-numbers
+- [ ] food-chain
+- [ ] custom-set
+- [ ] nth-prime
+- [ ] palindrome-products
+- [ ] pascals-triangle
+- [ ] saddle-points
