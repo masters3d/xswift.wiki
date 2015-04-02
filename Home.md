@@ -28,8 +28,7 @@ TODO:
 - [X] clock
 - [X] simply linked-list
 - [X] linked-list
-- [ ] wordy          // Needs Implementation
-- [ ] simple-cipher   // Needs Implementation
-- [ ] tournament  // Postponed
-
-
+- [X] wordy          
+- [X] simple-cipher   
+- [X] tournament  
+- [] acronym //https://github.com/exercism/xcsharp/commit/9c5e3a8c00513338b4842c0e0cf9006b40e01a15
