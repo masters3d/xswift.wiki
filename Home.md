@@ -31,4 +31,4 @@ TODO:
 - [X] wordy          
 - [X] simple-cipher   
 - [X] tournament  
-- [] acronym //https://github.com/exercism/xcsharp/commit/9c5e3a8c00513338b4842c0e0cf9006b40e01a15
+- [ ] acronym //https://github.com/exercism/xcsharp/commit/9c5e3a8c00513338b4842c0e0cf9006b40e01a15
